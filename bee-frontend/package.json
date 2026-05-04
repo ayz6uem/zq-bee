@@ -1,0 +1,30 @@
+{
+  "name": "bee-frontend",
+  "version": "1.0.0",
+  "description": "蜜蜂养殖巡检与蜂蜜产品溯源系统 - 前端",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx,ts,tsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0",
+    "axios": "^1.6.7",
+    "antd": "^5.14.0",
+    "@ant-design/icons": "^5.3.0",
+    "dayjs": "^1.11.10",
+    "recharts": "^2.12.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.0",
+    "typescript": "^5.3.0"
+  }
+}
